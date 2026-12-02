@@ -100,15 +100,14 @@
               <div><strong>Aplicación</strong><span>aprendizaje conectado a tu consulta</span></div>
             </div>
           </div>
-          <div
-            class="media-placeholder course-portrait"
-            role="img"
-            aria-label="Espacio reservado para una fotografía real del Dr. Barreto enseñando endodoncia con microscopio"
-          >
-            <span class="placeholder-mark" aria-hidden="true">＋</span>
-            <span class="placeholder-title">Dr. Barreto enseñando</span>
-            <small>Espacio para una fotografía real de formación con microscopio</small>
-          </div>
+          <img
+            class="course-portrait-photo"
+            src="assets/img/formacion-endodoncia-microscopio.jpg"
+            alt="Dr. Vicente Barreto realiza un tratamiento de endodoncia con microscopio"
+            width="1313"
+            height="1198"
+            fetchpriority="high"
+          />
         </div>
       </section>
       <section class="section" id="por-que-formarte">
@@ -158,15 +157,22 @@
           </div>
           <div class="course-modalities">
             <article class="course-card">
-              <div
-                class="media-placeholder course-card-image"
-                role="img"
-                aria-label="Espacio para una fotografía real del entrenamiento personalizado 1 a 1"
+              <a
+                class="course-poster-link"
+                href="assets/img/entrenamiento-1-a-1-endodoncia.png"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Abrir el afiche de entrenamiento personalizado 1 a 1 en tamaño completo"
               >
-                <span class="course-tag">ENTRENAMIENTO 1:1</span>
-                <span class="placeholder-mark" aria-hidden="true">＋</span>
-                <small>Imagen del entrenamiento</small>
-              </div>
+                <img
+                  class="course-card-poster"
+                  src="assets/img/entrenamiento-1-a-1-endodoncia.png"
+                  alt="Afiche de entrenamiento personalizado 1 a 1 en endodoncia desde cero"
+                  width="1122"
+                  height="1402"
+                  loading="lazy"
+                />
+              </a>
               <div class="course-card-content">
                 <h3>Entrenamiento personalizado 1:1</h3>
                 <p class="course-card-kicker">Uno a uno · a tu medida</p>
@@ -190,15 +196,22 @@
               </div>
             </article>
             <article class="course-card">
-              <div
-                class="media-placeholder course-card-image"
-                role="img"
-                aria-label="Espacio para una fotografía real de un taller modular de endodoncia"
+              <a
+                class="course-poster-link"
+                href="assets/img/curso-modular-endodoncia-2027.png"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Abrir el afiche del curso modular de endodoncia en tamaño completo"
               >
-                <span class="course-tag course-tag-blue">TALLERES MODULARES</span>
-                <span class="placeholder-mark" aria-hidden="true">＋</span>
-                <small>Imagen del taller</small>
-              </div>
+                <img
+                  class="course-card-poster"
+                  src="assets/img/curso-modular-endodoncia-2027.png"
+                  alt="Afiche del curso modular de endodoncia desde cero 2027, organizado por CPP"
+                  width="1122"
+                  height="1402"
+                  loading="lazy"
+                />
+              </a>
               <div class="course-card-content">
                 <h3>Talleres modulares</h3>
                 <p class="course-card-kicker">Programa modular · paso a paso</p>
@@ -247,41 +260,61 @@
           </div>
         </div>
       </section>
-      <section class="section soft" id="testimonios-alumnos">
+      <section class="section soft" id="alumnos-formacion">
         <div class="container">
           <div class="section-heading centered">
-            <p class="eyebrow">TESTIMONIOS DE ALUMNOS</p>
-            <h2>Experiencias de colegas en formación</h2>
+            <p class="eyebrow">FORMACIÓN EN CLÍNICA</p>
+            <h2>Alumnos que llevaron el curso</h2>
             <p>
-              Las experiencias de los alumnos se compartirán aquí con su
-              autorización.
+              Imágenes de participantes durante su formación práctica en
+              endodoncia.
             </p>
           </div>
-          <div class="course-testimonials">
-            <article>
-              <span class="course-quote-mark" aria-hidden="true">“</span>
-              <p>
-                Aquí irá la experiencia de un alumno sobre el entrenamiento y
-                los aprendizajes que pudo llevar a su práctica.
-              </p>
-              <small>Espacio para testimonio autorizado</small>
-            </article>
-            <article>
-              <span class="course-quote-mark" aria-hidden="true">“</span>
-              <p>
-                Aquí irá la experiencia de un colega que haya participado en un
-                taller modular.
-              </p>
-              <small>Espacio para testimonio autorizado</small>
-            </article>
-            <article>
-              <span class="course-quote-mark" aria-hidden="true">“</span>
-              <p>
-                Aquí irá una reseña real sobre el acompañamiento y la
-                metodología de formación.
-              </p>
-              <small>Espacio para testimonio autorizado</small>
-            </article>
+          <div class="course-carousel" data-course-carousel>
+            <div class="course-carousel-viewport" aria-live="polite">
+              <figure class="course-slide is-active" data-course-slide>
+                <img
+                  src="assets/img/alumnos-formacion-endodoncia-1.jpg"
+                  alt="Participantes de una actividad de formación en endodoncia en el consultorio"
+                  width="1200"
+                  height="1600"
+                  loading="lazy"
+                />
+                <figcaption>Participantes de la formación en endodoncia</figcaption>
+              </figure>
+              <figure class="course-slide" data-course-slide hidden>
+                <img
+                  src="assets/img/alumnos-formacion-endodoncia-2.jpg"
+                  alt="Participantes del curso en el consultorio después de una práctica clínica"
+                  width="960"
+                  height="1280"
+                  loading="lazy"
+                />
+                <figcaption>Práctica clínica durante el curso</figcaption>
+              </figure>
+            </div>
+            <div class="course-carousel-controls">
+              <button type="button" data-course-prev aria-label="Imagen anterior">
+                <span aria-hidden="true">←</span>
+              </button>
+              <div class="course-carousel-dots" aria-label="Elegir imagen">
+                <button
+                  type="button"
+                  data-course-indicator="0"
+                  aria-label="Mostrar imagen 1"
+                  aria-current="true"
+                ></button>
+                <button
+                  type="button"
+                  data-course-indicator="1"
+                  aria-label="Mostrar imagen 2"
+                  aria-current="false"
+                ></button>
+              </div>
+              <button type="button" data-course-next aria-label="Imagen siguiente">
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
           </div>
         </div>
       </section>
@@ -324,7 +357,6 @@
             <h2>Tu atención</h2>
             <a href="tratamientos.html">Tratamientos</a
             ><a href="casos.html">Casos clínicos</a
-            ><a href="testimonios.html">Testimonios</a
             ><a href="preguntas-frecuentes.html">Preguntas frecuentes</a>
           </div>
           <div>

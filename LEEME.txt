@@ -5,7 +5,6 @@ PÁGINAS
 index.html                 Inicio: las secciones informativas y el contacto.
 tratamientos.html          Cinco servicios, explicación y proceso de atención.
 casos.html                 Espacios de antes/después y contexto clínico.
-testimonios.html           Espacio reservado para reseñas verificadas.
 galeria.html               Galería con filtros de consultorio, tecnología y doctor.
 sobre-mi.html              Perfil y enfoque profesional.
 preguntas-frecuentes.html  Diez preguntas desplegables.
@@ -27,7 +26,7 @@ ORDEN DE LA PORTADA
 1. Gancho, retrato del doctor, llamada a agendar y cifras de confianza.
 2. Video de odontología en los detalles y beneficios para el paciente.
 3. Cinco tratamientos y tarjeta de evaluación.
-4. Casos y espacio para testimonios.
+4. Casos clínicos documentados.
 5. Franja para abordar el miedo, en azul oscuro.
 6. Perfil del Dr. Barreto.
 7. Contacto, mapa y selección del motivo de consulta.
@@ -57,11 +56,8 @@ No se han añadido premios ni certificados no proporcionados.
 PENDIENTES PARA LA VERSIÓN DEFINITIVA
 - Segunda fotografía para perfil y fotografía real del consultorio.
 - Radiografías, explicación y seguimiento de los casos 02 y 03.
-- Testimonios reales autorizados; la maqueta no verifica las citas de pacientes.
 - Horario de atención.
 - ID de medición GA4 para habilitar el reporte de clics en WhatsApp.
-- Fotografías reales para la página de Cursos y los talleres.
-- Testimonios de alumnos autorizados para publicar.
 - Fechas, duración y detalles de cada modalidad, cuando se confirmen.
 
 CÓMO AÑADIR FOTOS
@@ -104,12 +100,12 @@ No se guardan datos de pacientes en esta web ni se simula una reserva.
 FORMACIÓN PARA ODONTÓLOGOS
 cursos.html contiene portada, motivos para formarte, las modalidades
 Entrenamiento personalizado 1:1 y Talleres modulares, una vista resumida de
-la metodología, espacios para testimonios autorizados e inscripción por
+la metodología, un carrusel de fotografías de alumnos e inscripción por
 WhatsApp. metodologia.html desarrolla por separado los cuatro pasos:
 Fundamento, Demostración, Práctica y Aplicación. No se ofrecen productos ni
-pagos en línea. Las fotografías y reseñas son marcadores hasta recibir
-material real autorizado; no se publican precios, fechas ni testimonios
-inventados. El enlace "Conoce la metodología paso a paso" abre
+pagos en línea. Las imágenes de cursos se proporcionaron para esta página;
+el consultorio debe verificar las autorizaciones de publicación de personas
+identificables. El enlace "Conoce la metodología paso a paso" abre
 metodologia.html.
 
 VERIFICACIÓN DE ESTA ENTREGA

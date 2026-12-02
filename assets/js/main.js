@@ -89,6 +89,37 @@
         `${count} espacios de fotografía`;
     }),
   );
+  document.querySelectorAll("[data-course-carousel]").forEach((carousel) => {
+    const slides = [...carousel.querySelectorAll("[data-course-slide]")];
+    const indicators = [...carousel.querySelectorAll("[data-course-indicator]")];
+    if (slides.length < 2 || indicators.length !== slides.length) return;
+    let activeIndex = slides.findIndex((slide) =>
+      slide.classList.contains("is-active"),
+    );
+    if (activeIndex < 0) activeIndex = 0;
+    const showSlide = (index) => {
+      activeIndex = (index + slides.length) % slides.length;
+      slides.forEach((slide, slideIndex) => {
+        const isActive = slideIndex === activeIndex;
+        slide.hidden = !isActive;
+        slide.classList.toggle("is-active", isActive);
+        indicators[slideIndex].setAttribute(
+          "aria-current",
+          String(isActive),
+        );
+      });
+    };
+    carousel
+      .querySelector("[data-course-prev]")
+      ?.addEventListener("click", () => showSlide(activeIndex - 1));
+    carousel
+      .querySelector("[data-course-next]")
+      ?.addEventListener("click", () => showSlide(activeIndex + 1));
+    indicators.forEach((indicator, index) =>
+      indicator.addEventListener("click", () => showSlide(index)),
+    );
+    showSlide(activeIndex);
+  });
   document
     .getElementById("appointment-form")
     ?.addEventListener("submit", (e) => {
