@@ -604,14 +604,21 @@ img {
   height: 100%;
 }
 .case-pair {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
+  position: relative;
+  aspect-ratio: 1.5;
+  overflow: hidden;
+  background: #10222f;
 }
 .case-pair > img {
+  position: absolute;
+  inset: 0;
   display: block;
-  grid-column: 1 / -1;
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  min-width: 0;
+  min-height: 0;
 }
 .xray {
   min-height: 190px;
@@ -1031,7 +1038,13 @@ footer {
   margin: 0;
 }
 .gallery-photo {
-  min-height: 290px;
+  display: block;
+  width: 100%;
+  height: 320px;
+  object-fit: contain;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 8px;
 }
 .gallery-grid figcaption {
   padding: 18px 0;
@@ -1306,6 +1319,7 @@ details p {
   align-items: center;
   justify-content: center;
   gap: 20px;
+  flex-wrap: wrap;
   margin-top: 20px;
 }
 .course-carousel-controls > button {
@@ -1326,7 +1340,11 @@ details p {
 }
 .course-carousel-dots {
   display: flex;
+  flex-basis: 100%;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 10px;
+  order: -1;
 }
 .course-carousel-dots button {
   width: 11px;
@@ -1711,7 +1729,9 @@ details p {
     grid-template-columns: 1fr;
   }
   .gallery-photo {
-    min-height: 280px;
+    height: auto;
+    max-height: 65vh;
+    min-height: 0;
   }
   .filter {
     padding: 8px 13px;
@@ -1764,6 +1784,9 @@ details p {
   }
   .course-carousel-controls {
     gap: 16px;
+  }
+  .course-carousel-dots {
+    gap: 8px;
   }
   .course-card-content {
     padding: 21px;

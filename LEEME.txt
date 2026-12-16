@@ -4,8 +4,8 @@ DR. VICENTE MARTÍN BARRETO PEÑA — SITIO INFORMATIVO
 PÁGINAS
 index.html                 Inicio: las secciones informativas y el contacto.
 tratamientos.html          Cinco servicios, explicación y proceso de atención.
-casos.html                 Espacios de antes/después y contexto clínico.
-galeria.html               Galería con filtros de consultorio, tecnología y doctor.
+casos.html                 Casos clínicos de antes/después y contexto clínico.
+galeria.html               Galería filtrable de consultorio, equipo y atención.
 sobre-mi.html              Perfil y enfoque profesional.
 preguntas-frecuentes.html  Diez preguntas desplegables.
 cursos.html                Formación: seis secciones y dos modalidades.
@@ -19,7 +19,7 @@ assets/js/config.js         Dirección, horario, mapa e ID opcional de GA4.
 robots.txt / sitemap.xml    Instrucciones de rastreo e índice del sitio.
 assets/vendor/bootstrap.min.css   Bootstrap local; incluye aviso de licencia.
 assets/img/favicon.svg      Símbolo gráfico del sitio.
-assets/img/*.png            Retrato, radiografías e imágenes clínicas compartidas.
+assets/img/*.png / *.jpg    Retrato, radiografías, galería y formación.
 index.html y tratamientos.html incluyen Shorts incrustados y adaptables.
 
 ORDEN DE LA PORTADA
@@ -54,8 +54,8 @@ verificación independiente. Confirmarlas antes de publicar la web definitiva.
 No se han añadido premios ni certificados no proporcionados.
 
 PENDIENTES PARA LA VERSIÓN DEFINITIVA
-- Segunda fotografía para perfil y fotografía real del consultorio.
-- Radiografías, explicación y seguimiento de los casos 02 y 03.
+- Confirmar las fotografías definitivas del consultorio antes de publicar.
+- Explicación clínica y seguimiento de los casos 02 y 03.
 - Horario de atención.
 - ID de medición GA4 para habilitar el reporte de clics en WhatsApp.
 - Fechas, duración y detalles de cada modalidad, cuando se confirmen.
@@ -71,8 +71,8 @@ Añade en styles.css:
   max-height:520px; object-fit:cover; border-radius:8px; }
 En la galería conserva el figure con data-category para mantener los filtros.
 Usa textos alternativos descriptivos. No publiques datos identificables en
-radiografías; añade únicamente material con autorización para su publicación.
-Los marcadores son deliberadamente explícitos: no representan fotos reales.
+radiografías ni fotos clínicas sin autorización para su publicación.
+Los marcadores restantes son explícitos: no representan fotos reales.
 
 MAPA Y DIRECCIÓN
 El mapa usa las coordenadas del perfil de Google Maps "Centro Odontológico Dr.
@@ -100,8 +100,10 @@ No se guardan datos de pacientes en esta web ni se simula una reserva.
 FORMACIÓN PARA ODONTÓLOGOS
 cursos.html contiene portada, motivos para formarte, las modalidades
 Entrenamiento personalizado 1:1 y Talleres modulares, una vista resumida de
-la metodología, un carrusel de fotografías de alumnos e inscripción por
-WhatsApp. metodologia.html desarrolla por separado los cuatro pasos:
+la metodología, un carrusel de once fotografías de alumnos e inscripción por
+WhatsApp. galeria.html incluye un filtro por consultorio, tecnología y doctor,
+además de una sección de práctica clínica. metodologia.html desarrolla por
+separado los cuatro pasos:
 Fundamento, Demostración, Práctica y Aplicación. No se ofrecen productos ni
 pagos en línea. Las imágenes de cursos se proporcionaron para esta página;
 el consultorio debe verificar las autorizaciones de publicación de personas
@@ -109,10 +111,11 @@ identificables. El enlace "Conoce la metodología paso a paso" abre
 metodologia.html.
 
 VERIFICACIÓN DE ESTA ENTREGA
-Comprobación estática de páginas, archivos, enlaces internos y fragmentos.
-Comprobación de sintaxis de los dos archivos JavaScript con Node.
-No se inició servidor local ni localhost, ni se hizo una revisión visual en
-navegador. Revisa la apertura directa en tus dispositivos antes de publicar.
+Comprobación de sintaxis de main.js con Node y de git diff --check.
+Se verificaron las rutas y dimensiones de las imágenes nuevas, además de los
+11 pasos del carrusel, sus 11 controles y las 7 fotos de galería.
+No se inició un servidor local ni se hizo una revisión visual en navegador.
+Revisa el sitio en tus dispositivos antes de publicar.
 Diseño preparado para escritorio, tableta y móvil, con menú accesible,
 foco visible, enlace para saltar al contenido y movimiento reducido.
 

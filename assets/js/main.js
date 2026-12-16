@@ -79,14 +79,20 @@
         b.setAttribute("aria-pressed", String(b === button));
       });
       let count = 0;
-      document.querySelectorAll("[data-category]").forEach((item) => {
+      const galleryItems = [...document.querySelectorAll("[data-category]")];
+      galleryItems.forEach((item) => {
         item.hidden =
           button.dataset.filter !== "all" &&
           item.dataset.category !== button.dataset.filter;
         if (!item.hidden) count++;
       });
+      document.querySelectorAll("[data-gallery-group]").forEach((group) => {
+        group.hidden = !group.querySelector(
+          "[data-category]:not([hidden])",
+        );
+      });
       document.getElementById("gallery-status").textContent =
-        `${count} espacios de fotografía`;
+        `${count} ${count === 1 ? "fotografía" : "fotografías"}`;
     }),
   );
   document.querySelectorAll("[data-course-carousel]").forEach((carousel) => {
